@@ -73,7 +73,7 @@ export function Header() {
             <span className="hidden sm:inline">Say Hello</span>
           </a>
           <a
-            href="https://linkedin.com"
+            href="https://www.linkedin.com/in/baskrganesan/"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center justify-center w-10 h-10 rounded hover:opacity-80 transition-opacity flex-shrink-0"
@@ -135,7 +135,7 @@ export function Header() {
             )
           })}
           <a
-            href="https://linkedin.com"
+            href="https://www.linkedin.com/in/baskrganesan/"
             target="_blank"
             rel="noopener noreferrer"
             className="flex-shrink-0 w-8 h-8 flex items-center justify-center rounded hover:opacity-80 transition-opacity"

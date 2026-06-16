@@ -126,8 +126,8 @@ export default function Home() {
               <a href="mailto:baski3d@gmail.com" className="hover:text-primary transition-colors">
                 Email: baski3d@gmail.com
               </a>
-              <a href="https://linkedin.com" className="hover:text-primary transition-colors">
-                LinkedIn: linkedin.com/in/yourname
+              <a href="https://www.linkedin.com/in/baskrganesan/" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
+                LinkedIn: linkedin.com/in/baskrganesan
               </a>
               <a href="https://twitter.com" className="hover:text-primary transition-colors">
                 Twitter: @yourhandle
