@@ -25,17 +25,19 @@ const experiments = [
   },
   {
     id: 3,
-    title: 'Experiment Three',
-    description: 'Visual exploration and motion design',
-    tags: ['Motion', 'Visual'],
-    href: '#',
+    title: 'PolicyWorks',
+    description: 'AI-powered platform transforming job descriptions into interview preparation and policy intelligence.',
+    tags: ['AI', 'Policy', 'Insights'],
+    href: null,
     external: false,
+    modal: true,
   },
 ]
 
 export default function Play() {
   const [isJobDescModalOpen, setIsJobDescModalOpen] = useState(false)
   const [isExperimentTwoModalOpen, setIsExperimentTwoModalOpen] = useState(false)
+  const [isPolicyWorksModalOpen, setIsPolicyWorksModalOpen] = useState(false)
 
   const handleExperimentClick = (experiment: typeof experiments[0]) => {
     if (experiment.modal) {
@@ -43,6 +45,8 @@ export default function Play() {
         setIsJobDescModalOpen(true)
       } else if (experiment.id === 2) {
         setIsExperimentTwoModalOpen(true)
+      } else if (experiment.id === 3) {
+        setIsPolicyWorksModalOpen(true)
       }
     } else if (experiment.href) {
       window.location.href = experiment.href
@@ -145,6 +149,29 @@ export default function Play() {
             {
               label: 'Learn More',
               href: 'https://prd-whisperer-shell.lovable.app/analyze',
+              variant: 'secondary',
+            },
+          ]}
+        />
+
+        {/* PolicyWorks Modal */}
+        <AppInfoModal
+          isOpen={isPolicyWorksModalOpen}
+          onClose={() => setIsPolicyWorksModalOpen(false)}
+          appName="PolicyWorks"
+          appDescription="AI-powered policy intelligence and organizational impact analysis platform"
+          appIcon="/placeholder-logo.png"
+          about="PolicyWorks is an intelligent platform designed to help organizations understand complex policies, their implementation requirements, and potential organizational impact. Using advanced AI analysis, it transforms policy documents into actionable insights, identifies implementation challenges, maps stakeholder impact, and provides recommended change management strategies. Perfect for HR professionals, policy makers, compliance teams, and organizational leaders who need to quickly understand policy implications and plan effective rollouts."
+          story="Organizations struggle to quickly extract critical insights from dense policy documents and understand their true organizational impact. Policy implementation often fails because teams don't fully anticipate downstream effects or resistance. PolicyWorks was built to bridge this gap—enabling leaders to rapidly understand policy implications, identify affected stakeholders, and plan more effective implementation strategies. It transforms policy review from a compliance checkbox into a strategic organizational tool that drives better decision-making."
+          links={[
+            {
+              label: 'Try PolicyWorks',
+              href: 'https://policyworks.lovable.app',
+              variant: 'primary',
+            },
+            {
+              label: 'Learn More',
+              href: 'https://policyworks.lovable.app',
               variant: 'secondary',
             },
           ]}
